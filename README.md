@@ -34,5 +34,5 @@ I used generative AI as a learning and productivity aid on these projects, not a
 <br>
 ## Link to the Project Notebooks<br>
 <br>
-[Link to Project on Google](https://drive.google.com/drive/folders/1GUuIVgAuo602zA_naFm8NvZjb9IbNn2M?usp=drive_link)<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/1GUuIVgAuo602zA_naFm8NvZjb9IbNn2M?usp=sharing)<br>
 
